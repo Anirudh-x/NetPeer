@@ -1,3 +1,7 @@
+dist/
+.env
+
+
 # Logs
 logs
 *.log
@@ -32,7 +36,6 @@ dist-ssr/
 **/*.log
 **/build/
 Cargo.lock
-**/src-tauri/tauri.conf.json
 **/src-tauri/bundle/*
 
 # OS generated files
